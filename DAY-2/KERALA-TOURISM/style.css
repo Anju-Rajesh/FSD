@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    background-image: url('images/hero-bg.png');
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+nav {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+.navbar-links{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap:20px;
+
+}
+.nav-link{
+    list-style-type: none;
+}
+.nav-link a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+.nav-btn{
+    border: 2px solid green;
+    /* tranparent */
+    background-color: rgba(0,0,0,0);
+    padding: 10px;
+    transition: background-color is ease;
+}
+.nav-btn:hover{
+    background-color: rgb(6, 141, 67);
+}
+body{
+    font-family: "Poppins", sans-serif;
+    /* font-weight: 100; */
+}

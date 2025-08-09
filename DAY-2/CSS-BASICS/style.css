@@ -1,0 +1,67 @@
+/* Universal Selector */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* ID Selector */
+#fav-colors{
+    text-decoration: underline;
+    color: #9b4fb5;
+}
+
+/* class selector */
+.para-align{
+    text-align: center;
+}
+
+nav ul li{
+    list-style-type:none;
+}
+div{
+    width: 300px;
+    margin: 0 auto;
+    background-color: rgb(226, 187, 247);
+    padding: 20px 40px;
+
+
+}
+span{
+    color: #4c1956;
+    font-style: italic;
+    font-weight: bold;
+    text-transform: uppercase;
+    /* font-variant-caps: all-small-caps; */
+    background-color: #b274c3;
+
+}
+img{
+    height: 500px;
+    width: 400px;
+}
+nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    /* gap: 40px; */
+    align-items: center;
+}
+nav ul li a{
+    /* underline */
+    text-decoration: none;
+
+}
+nav{
+    background-color: #b987ce;
+    padding: 10xp 20xp;
+}
+nav ul li a:hover{
+    background-color: #a967b2;
+    border-radius: 4px;
+}
+body{
+    font-family: "Libertinus Sans", sans-serif ;
+}
+h1,h3{
+    font-family: "Poppins", sans-serif ;
+    font-style: italic;
+}

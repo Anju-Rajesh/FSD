@@ -1,0 +1,38 @@
+#red{
+    color: white;
+    background-color: rgb(225, 73, 73);
+    font-weight: bold;
+    width: 150px;
+    height: 50px;
+}
+#red:hover{
+    background-color: #8f2218;
+    border-radius: 4px;
+}
+#green{
+    color: white;
+    background-color: rgb(23, 175, 117);
+    font-weight: bold;
+    border-radius: 12px;
+    width: 150px;
+    height: 50px;
+}
+#green:hover{
+    background-color: #0c4f33;
+    border-radius: 4px;
+    transform: scale(1.2);
+}
+#blue{
+    color: white;
+    background-color: rgb(56, 63, 183);
+    font-weight: bold;
+    width: 150px;
+    height: 50px;
+}
+#blue:hover{
+    background-color: #2a1278;
+    border-radius: 4px;
+}
+button{
+        margin: 20px;
+}
